@@ -8,7 +8,7 @@ The project studies how gene-expression, copy-number and mutation evidence can b
 
 ## Reproducibility and availability
 
-This public repository is under restoration. Executable source code and complete reproducibility materials have **not yet been restored or verified**. Do not treat its current contents as a validated computational package or use them for clinical decisions.
+This public repository is under restoration. A subset of archived analysis scripts has been recovered and replayed internally. Executable source code and complete reproducibility materials have **not yet been publicly released or independently verified as a standalone package**. Do not treat its current contents as a validated computational package or use them for clinical decisions.
 
 Methods and results should be interpreted using the relevant manuscript and its published or officially shared supporting material, when available. Dataset access is subject to the originating providers' licenses and conditions.
 
@@ -20,4 +20,6 @@ Local file-system paths, credentials, patient-level data, internal deliberations
 
 ## Status
 
-**Public documentation only; source-code restoration and release review pending.**
+**Public documentation only — updated 2026-12-08. Partial internal script recovery and replay completed; public code release and standalone reproducibility verification pending.**
+
+See [RECOVERY_STATUS.md](RECOVERY_STATUS.md) for the distinction between internal recovery and public availability.
